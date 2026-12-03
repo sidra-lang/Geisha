@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Deprecated:** This repository is archived and no longer maintained.
+> Please see **[geisha-lang/geisha.gsa](https://github.com/geisha-lang/geisha.gsa)** for the current Geisha programming language and self-hosted compiler.
+
 # Geisha
 
 <del> Just a toy </del> A strict language with ML-like HM type system.
